@@ -1,0 +1,4 @@
+<resources>
+
+    <style name="Theme.PR9" parent="Theme.AppCompat.DayNight.NoActionBar" />
+</resources>

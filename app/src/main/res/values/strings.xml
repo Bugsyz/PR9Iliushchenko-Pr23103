@@ -1,0 +1,12 @@
+<resources>
+    <string name="app_name">PR9</string>
+    <string name="title_activity_sign_in">SignInActivity</string>
+    <string name="login">Login:</string>
+    <string name="password">Password:</string>
+    <string name="entry">Вход</string>
+    <string name="per">Перейти</string>
+    <string name="welcome">Добро пожаловать</string>
+    <string name="login2">Логин</string>
+    <string name="password2">Пароль</string>
+    <string name="entry2">Войти</string>
+</resources>

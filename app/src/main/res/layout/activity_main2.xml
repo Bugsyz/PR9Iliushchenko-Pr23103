@@ -1,0 +1,92 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@android:color/black">
+
+    <ImageView
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:scaleType="fitXY"
+        android:src="@drawable/map"
+        tools:ignore="ContentDescription,ImageContrastCheck" />
+
+    <Button
+        android:id="@+id/buttonBack"
+        android:layout_width="160dp"
+        android:layout_height="50dp"
+        android:layout_gravity="bottom|center_horizontal"
+        android:layout_marginBottom="40dp"
+        android:text="Назад"
+        android:textSize="16sp"
+        android:background="@drawable/button_background"
+        android:textColor="@android:color/black"
+        tools:ignore="HardcodedText" />
+
+    <Button
+        android:id="@+id/buttonLocation1"
+        android:layout_width="80dp"
+        android:layout_height="48dp"
+        android:layout_gravity="top|left"
+        android:layout_marginLeft="100dp"
+        android:layout_marginTop="120dp"
+        android:background="@drawable/button_background"
+        android:text="М1"
+        android:textColor="@android:color/black"
+        android:textSize="12sp"
+        tools:ignore="HardcodedText,RtlHardcoded" />
+
+    <Button
+        android:id="@+id/buttonLocation2"
+        android:layout_width="80dp"
+        android:layout_height="48dp"
+        android:layout_gravity="top|right"
+        android:layout_marginTop="160dp"
+        android:layout_marginRight="100dp"
+        android:background="@drawable/button_background"
+        android:text="М2"
+        android:textColor="@android:color/black"
+        android:textSize="12sp"
+        tools:ignore="HardcodedText,RtlHardcoded" />
+
+    <Button
+        android:id="@+id/buttonLocation3"
+        android:layout_width="80dp"
+        android:layout_height="48dp"
+        android:layout_gravity="center"
+        android:layout_marginLeft="50dp"
+        android:layout_marginTop="-50dp"
+        android:background="@drawable/button_background"
+        android:text="М3"
+        android:textColor="@android:color/black"
+        android:textSize="12sp"
+        tools:ignore="HardcodedText,RtlHardcoded" />
+
+    <Button
+        android:id="@+id/buttonLocation4"
+        android:layout_width="80dp"
+        android:layout_height="48dp"
+        android:layout_gravity="center"
+        android:layout_marginTop="100dp"
+        android:layout_marginRight="150dp"
+        android:background="@drawable/button_background"
+        android:text="М4"
+        android:textColor="@android:color/black"
+        android:textSize="12sp"
+        tools:ignore="HardcodedText,RtlHardcoded" />
+
+    <Button
+        android:id="@+id/buttonLocation5"
+        android:layout_width="80dp"
+        android:layout_height="48dp"
+        android:layout_gravity="bottom|left"
+        android:layout_marginLeft="120dp"
+        android:layout_marginBottom="120dp"
+        android:background="@drawable/button_background"
+        android:text="М5"
+        android:textColor="@android:color/black"
+        android:textSize="12sp"
+        tools:ignore="HardcodedText,RtlHardcoded" />
+
+</FrameLayout>
